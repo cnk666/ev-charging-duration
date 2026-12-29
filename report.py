@@ -44,7 +44,8 @@ def page(i,tag,title,sub):
     key=f'page{i}'
     c.bookmarkPage(key)
     if i in [1,2,4,7,10,13]:
-        c.addOutlineEntry(tag,key,level=0)
+        c.bookmarkHorizontalAbsolute(key+'part',842)
+        c.addOutlineEntry(tag,key+'part',level=0)
     if i==1:
         t(298,105,title,21,N,'B',.5)
     else:
